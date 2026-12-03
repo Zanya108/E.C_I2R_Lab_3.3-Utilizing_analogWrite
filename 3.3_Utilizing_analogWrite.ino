@@ -14,7 +14,7 @@ void loop(){
   // Red LED cycle
   analogWrite (redLED, 255);// full power
   delay(waitTime);
-  analogWrite (redLED, 100);  // 40% power
+  analogWrite (redLED, 102);  // 40% power
   delay(waitTime);
   analogWrite (redLED, 0);     // no power
   delay(waitTime);
@@ -22,7 +22,7 @@ void loop(){
   // Green LED cycle
   analogWrite (greenLED, 255);// full power
   delay(waitTime);
-  analogWrite (greenLED, 100);  // 40% power
+  analogWrite (greenLED, 102);  // 40% power
   delay(waitTime);
   analogWrite (greenLED, 0);     // no power
   delay(waitTime);
@@ -30,7 +30,7 @@ void loop(){
   // Blue LED cycle
   analogWrite (blueLED, 255);// full power
   delay(waitTime);
-  analogWrite (blueLED, 100);  // 40% power
+  analogWrite (blueLED, 102);  // 40% power
   delay(waitTime);
   analogWrite (blueLED, 0);     // no power
   delay(waitTime);
